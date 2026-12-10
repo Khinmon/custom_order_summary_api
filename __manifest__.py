@@ -2,7 +2,7 @@
 {
     "name": "Custom Order Summary API",
     "version": "17.0.1.0.0",
-    "summary": "Optimized Order Summary and Delivery Quantities API with JWT and WebSocket updates",
+    "summary": "Optimized Order Summary and Delivery Quantities API with JWT and WebSocket updatessss",
     "description": """
     Provides optimized JSON API endpoint for large-scale order summary
     with delivery/manufacturing/ordered quantities.
